@@ -7,6 +7,8 @@
 
 do you like this extension? Help me to make it better with a donation, click the first button.
 
+This project is abandoned; development continues in this [fork](https://github.com/bruno-ns/harbour-xharbour-community).
+
 ## Features
 
 - [syntax hightlight](https://github.com/APerricone/harbourCodeExtension/wiki/Syntax-hightlight), with [Edgard Lorraine Messias](https://github.com/edgardmessias)
